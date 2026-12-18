@@ -2,8 +2,8 @@ import sqlite3
 
 class Database:
     # Constructor - database connect karo aur table banao
-    def __init__(self):
-        self.conn = sqlite3.connect("contacts.db")
+    def __init__(self, db_path="contacts.db"):
+        self.conn = sqlite3.connect(db_path)
         self.cursor = self.conn.cursor()
         self.create_table()
 
